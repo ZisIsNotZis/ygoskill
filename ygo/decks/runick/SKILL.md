@@ -28,7 +28,7 @@ description: 神碑 (Runick) deck experience: Fountain quick-play engine, deck-o
 - Step 2: 胡基 55990317 trigger on being summoned from the Extra Deck, discard 1 card as cost, add 神碑之泉 92107604 from deck to hand
 - Step 3: activate 神碑之泉 92107604, the engine is now live for the opponent turn
 - Step 4: every additional Runick quick-play in hand becomes chainable disruption plus 1 to 4 deck banishes, and the Fountain recycles and draws once per turn
-- Halt point: Ash Blossom on the 神碑的锋芒 search or on 胡基 search stops the line, no discardable card in hand blocks 胡基 effect
+- Halt point: This summon route relies on 胡基's search for 神碑之泉. With no card to discard, stop at 胡基 with 神碑之泉 still in the Deck; Ash Blossom on 胡基's search also stops the route. Ash Blossom on 神碑的锋芒's search is a separate case and applies only when Tip's search mode was chosen.
 - Alternative opener: 星球改造 73628505 alone adds 神碑之泉 92107604 directly, but leaves no monster on the field
 
 - **End Field After Hugin's Search Resolves and Fountain Is Activated**

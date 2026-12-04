@@ -1,6 +1,6 @@
 # Runick Tip summon route: verification record
 
-- **Entry:** [README](README.md) → [skill index](SKILL.md) → [Yu-Gi-Oh!](ygo/SKILL.md) → [deck experience](ygo/decks/SKILL.md) → [Runick](ygo/decks/runick/SKILL.md#神碑-runick-deck-experience), lines 24–36. The correction is against baseline `120898038d8d03dbf8dd88900e9397c279882064` and changes the route title, starter, and end-field title.
+- **Entry:** [README](README.md) → [skill index](SKILL.md) → [Yu-Gi-Oh!](ygo/SKILL.md) → [deck experience](ygo/decks/SKILL.md) → [Runick](ygo/decks/runick/SKILL.md#神碑-runick-deck-experience), lines 24–36. The original correction against `120898038d8d03dbf8dd88900e9397c279882064` changed the route title, starter, and end-field title; a follow-up clarified the summon-route halt point.
 - **Fixed setup:** Main Phase 1, free Extra Monster Zone, Hugin in the Extra Deck, Fountain in the Deck, effects unused, no responses or other restrictions. Choose Tip's summon mode in both branches.
   - **Tip plus a discardable card:** Tip resolves, summoning Hugin. Discard the other card to activate Hugin's search in a new chain. Add Fountain when that effect resolves; activate Fountain separately. End: Hugin and face-up Fountain.
   - **Tip only:** Tip still summons Hugin. There is no card to discard, so Hugin's search cannot be activated. End: Hugin on the field, Fountain still in the Deck. Tip's separate search mode does not summon Hugin.
