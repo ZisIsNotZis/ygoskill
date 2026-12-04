@@ -2,6 +2,10 @@
 
 Structured knowledge base for Yu-Gi-Oh! and YGOPro, organized as a skill tree for AI-assisted deck building, card research, combo design, and script implementation.
 
+- **Completed:** One fixed Runick Tip (神碑的锋芒) example, checked on paper against linked official English TCG card text: with a discard, Hugin can find Fountain; without one, the summon route stops at Hugin. No simulator run.
+- **Read the example:** [Skill index](SKILL.md) → [Yu-Gi-Oh!](ygo/SKILL.md) → [Deck experience](ygo/decks/SKILL.md) → [Runick summon route](ygo/decks/runick/SKILL.md#神碑-runick-deck-experience). On the Runick page, find “Hugin + Fountain Requires a Discard” and follow the starter and halt point. The three card names in the starter link to their official texts.
+- [Verification scope and sources](COMPLETION.md)
+
 ## Structure
 
 ```

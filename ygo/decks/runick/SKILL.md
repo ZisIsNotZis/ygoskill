@@ -21,9 +21,9 @@ description: 神碑 (Runick) deck experience: Fountain quick-play engine, deck-o
 - Option B needs a free Extra Monster Zone or a zone a Link monster points to, so typically only one Runick monster is on the field at a time, verified via GetLocationCountFromEx with the extra zone flag in every quick-play script
 - 神碑的欺诳 29595202: forced trigger that banishes 1 card from the opponent deck top whenever ANY player activates a quick-play, including your own Runick plays and the opponent quick-plays, verified in c29595202.lua with no player check
 
-- **One-Card Combo: 神碑的锋芒**
+- **神碑的锋芒 Summon Route: Hugin + Fountain Requires a Discard**
 
-- Starter: 神碑的锋芒 31562086 in hand, no other cards needed
+- Starter: [神碑的锋芒 31562086](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=17373&request_locale=en) and one other discardable card in hand. With only Tip, its summon mode can still summon [神碑之翼 胡基 55990317](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=17383&request_locale=en), but Hugin cannot activate its search for [神碑之泉 92107604](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=17381&request_locale=en). Tip's separate search mode does not summon Hugin.
 - Step 1: activate 神碑的锋芒 31562086 with option B, special summon 神碑之翼 胡基 55990317 from the Extra Deck to the Extra Monster Zone
 - Step 2: 胡基 55990317 trigger on being summoned from the Extra Deck, discard 1 card as cost, add 神碑之泉 92107604 from deck to hand
 - Step 3: activate 神碑之泉 92107604, the engine is now live for the opponent turn
@@ -31,7 +31,7 @@ description: 神碑 (Runick) deck experience: Fountain quick-play engine, deck-o
 - Halt point: Ash Blossom on the 神碑的锋芒 search or on 胡基 search stops the line, no discardable card in hand blocks 胡基 effect
 - Alternative opener: 星球改造 73628505 alone adds 神碑之泉 92107604 directly, but leaves no monster on the field
 
-- **End Field One-Card**
+- **End Field After Hugin's Search Resolves and Fountain Is Activated**
 
 - 神碑之泉 92107604 face up plus 神碑之翼 胡基 55990317 in the Extra Monster Zone
 - 胡基 55990317 protection: banishes itself to prevent any other card you control from being destroyed by card effect, making it the Fountain guardian
